@@ -1,68 +1,34 @@
-# 👋 Hey, I'm Vitor Diorio
+# Vitor Diorio
 
-💻 Fullstack Developer  
-🌍 Working from anywhere  
-🚀 Building useful stuff (not just wrappers)
+**Frontend Engineer · React · TypeScript · Test Automation**
 
----
+Remote from Brazil (UTC-3), working in English with U.S.-based teams.
 
-## 🧠 About me
+## What I do
 
-- I build real products, not just AI wrappers
-- Currently focused on backend + system design
-- Arch Linux user (btw)
-- Interested in self-hosting, automation and privacy
-- Exploring Go for scalable systems
+- Build React and TypeScript interfaces: real-time dashboards (WebSockets, React Grid Layout), e-commerce storefronts and customer self-service apps.
+- Write end-to-end test automation with Playwright and TypeScript, running in CI with GitHub Actions.
 
----
+## Recent work
 
-## ⚒️ Tech Stack
+- **Umbrage · Weatherford CygNet HMI**: dozens of customizable real-time dashboard widgets for industrial monitoring.
+- **Umbrage · Coca-Cola AI platform**: about 200 Playwright end-to-end scenarios covering roughly 80% of the application.
+- **Peak One Dev**: dozens of e-commerce storefronts, with mobile performance improved by up to 90%.
 
-**Frontend**
-- React / React Native
-- TypeScript
-- Zustand / MobX / Redux
+## Stack
 
-**Backend**
-- Node.js
-- Go (learning & building)
-- REST / APIs
-- Authentication systems
+- **Frontend:** React, Next.js, TypeScript, Redux, Zustand, React Query, Tailwind CSS, Material UI, Storybook, Vite
+- **Testing:** Playwright, Jest, React Testing Library, GitHub Actions, CircleCI
+- **Also:** Node.js, GraphQL, SQL
 
-**Infra / DevOps**
-- Linux (Arch)
-- Docker (learning / using)
-- Self-hosted services
-- Networking (Pi-hole, VPN, homelab)
-  
----
+## Side projects
 
-## 📈 GitHub Stats
+- [edhcounter-rn](https://github.com/vdiorio/edhcounter-rn): life counter for Magic: The Gathering Commander, in React Native and TypeScript.
+- [gitconv-cli](https://github.com/vdiorio/gitconv-cli): conventional commits CLI in TypeScript.
+- [obs-clip](https://github.com/vdiorio/obs-clip): small Rust utility to save OBS replay clips.
 
-![Stats](https://github-readme-stats.vercel.app/api?username=SEU_USERNAME&show_icons=true&theme=tokyonight)
+Outside work I tinker with Linux, self-hosting and Go.
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USERNAME&layout=compact&theme=tokyonight)
+## Contact
 
----
-
-## 🧰 What I'm exploring
-
-- Distributed systems
-- Observability
-- Low-level Linux stuff
-- AI agents (beyond hype)
-
----
-
-## 📫 Contact
-
-- GitHub: https://github.com/SEU_USERNAME
-- LinkedIn: (coloca aqui se quiser)
-- Email: (opcional)
-
----
-
-## ⚡ Philosophy
-
-> Build things that actually matter.  
-> Avoid hype. Focus on fundamentals.
+- LinkedIn: https://www.linkedin.com/in/vitordiorio
